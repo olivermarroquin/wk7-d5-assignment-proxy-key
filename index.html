@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Worker AI</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body class="min-h-screen bg-gray-100">
+    <header class="p-4">
+      <h1 class="text-xl font-bold">Workers Demo</h1>
+    </header>
+
+    <main>
+      <div class="fixed bottom-4 right-4 w-80 bg-white shadow-lg rounded-lg">
+        <header
+          id="chatHeader"
+          class="flex items-center justify-between border-b border-gray-200 px-4 py-3 cursor-pointer"
+        >
+          <h2 class="font-semibold">Workers</h2>
+          <span id="time" class="text-sm text-gray-500">2m ago</span>
+        </header>
+
+        <div id="chatWindow">
+          <output>
+            <div
+              class="h-[300px] overflow-auto space-y-3 p-3"
+              id="output"
+            ></div>
+          </output>
+
+          <footer>
+            <form
+              class="flex gap-2 border-t border-gray-200 justify-end p-3"
+              id="inputArea"
+            >
+              <input
+                class="border-gray-300 flex-1 border rounded-md text-sm px-3 py-2 focus:border-blue-500 outline-none"
+                type="text"
+                name="prompt"
+                id="prompt"
+                placeholder="Ask about instruments..."
+              />
+              <button
+                class="rounded-md bg-blue-600 px-4 py-2 text-white"
+                type="submit"
+              >
+                Send
+              </button>
+            </form>
+          </footer>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
